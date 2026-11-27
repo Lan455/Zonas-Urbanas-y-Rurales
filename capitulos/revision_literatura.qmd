@@ -9,6 +9,7 @@ La revisión de literatura reúne investigaciones que permiten conocer cómo se 
 El propósito no es solamente presentar los resultados de otros autores, sino identificar qué aspectos han sido estudiados, qué metodologías se han utilizado y qué elementos todavía necesitan mayor análisis.
 
 ## 3.1. Fundamentos teóricos sobre educación e ingresos laborales
+
 La relación entre educación e ingresos laborales ha sido estudiada desde diferentes enfoques económicos. Uno de los más importantes es la teoría del capital humano, que considera la educación como una inversión capaz de mejorar las habilidades y la productividad de las personas.
 @Schultz (1961) plantea que la inversión en educación contribuye al desarrollo del capital humano y puede generar beneficios económicos. @Becker (1962) amplía este enfoque al explicar que la formación y la capacitación representan inversiones que permiten aumentar las capacidades productivas de los individuos.
 Posteriormente, @Mincer (1958) estudió la relación entre la inversión en capital humano y la distribución de los ingresos personales. Sus planteamientos dieron origen a una de las herramientas más utilizadas en economía laboral para analizar los retornos de la educación.
