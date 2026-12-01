@@ -11,7 +11,7 @@ book:
     - capitulos/intro.qmd
     - capitulos/datos_variables.qmd
     - capitulos/revision_literatura.qmd
-    - references.qmd
+    - capitulos/references.qmd
 
 bibliography: referencias.bib
 lang: es
