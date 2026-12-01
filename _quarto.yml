@@ -8,8 +8,9 @@ book:
   chapters:
     - index.qmd
     - capitulos/intro.qmd
-    - capitulos/revision_literatura.qmd    
-    - capitulos/references.qmd
+    - capitulos/datos_variables.qmd
+    - capitulos/revision_literatura.qmd
+    
     
 bibliography: referencias.bib
 lang: es
