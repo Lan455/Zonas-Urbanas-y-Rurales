@@ -1,9 +1,7 @@
----
-title: "datos_variables"
-format: html
----
 
-#Definición y medición de las variables
+# Datos y variables
+
+## Definición y medición de las variables
 
 Para el desarrollo de la investigación se consideran variables relacionadas con las características educativas, demográficas y territoriales de los trabajadores. La escolaridad se medirá mediante los años de educación aprobados por cada individuo, mientras que la edad se expresará en años cumplidos al momento de la encuesta.
 

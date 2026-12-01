@@ -3,29 +3,25 @@ project:
 
 book:
   title: "Zonas Urbanas y Rurales"
-  author: "María Andrade & Camila cedeño"
+  author: "María Andrade & Camila Cedeño"
   date: "28/10/2026"
+
   chapters:
     - index.qmd
     - capitulos/intro.qmd
     - capitulos/datos_variables.qmd
     - capitulos/revision_literatura.qmd
-    
-    
+    - references.qmd
+
 bibliography: referencias.bib
 lang: es
-reference-section-title: "Referencias"
-nocite: |
-  @*
 
 format:
   html:
     theme:
       - cosmo
       - brand
+
   pdf:
     documentclass: scrreprt
-
-Seditor: visual
-
-
+number-sections: true
