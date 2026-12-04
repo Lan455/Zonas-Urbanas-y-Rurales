@@ -1,0 +1,67 @@
+/* Formato visual de referencia APA 7 para la salida HTML de Quarto */
+html, body, #quarto-content, #quarto-document-content,
+#quarto-document-content p,
+#quarto-document-content li,
+#quarto-document-content table {
+  font-family: "Times New Roman", Times, serif !important;
+  font-size: 11pt;
+  color: #000;
+}
+
+#quarto-document-content {
+  line-height: 2 !important;
+  max-width: 6.5in;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#quarto-document-content p {
+  line-height: 2 !important;
+  text-indent: 0.5in;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+#quarto-document-content li p,
+#quarto-document-content blockquote p,
+#refs p {
+  text-indent: 0;
+}
+
+#quarto-document-content h1,
+#quarto-document-content h2,
+#quarto-document-content h3,
+#quarto-document-content h4 {
+  font-family: "Times New Roman", Times, serif !important;
+  font-size: 11pt;
+  color: #000;
+  line-height: 2;
+}
+
+#quarto-document-content h1 {
+  text-align: center;
+  font-weight: bold;
+}
+
+#quarto-document-content h2 {
+  text-align: left;
+  font-weight: bold;
+}
+
+#quarto-document-content h3 {
+  text-align: left;
+  font-weight: bold;
+  font-style: italic;
+}
+
+#refs .csl-entry {
+  padding-left: 0.5in;
+  text-indent: -0.5in;
+  margin-bottom: 0;
+  line-height: 2;
+}
+
+@page {
+  size: letter;
+  margin: 1in;
+}

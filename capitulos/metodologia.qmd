@@ -1,0 +1,24 @@
+# Especificación del modelo econométrico
+
+## Ecuación de ingresos de Mincer
+
+Como especificación econométrica complementaria se plantea la ecuación de ingresos de Mincer, que relaciona el ingreso laboral con la educación y la experiencia potencial del individuo [@Mincer1974]. Para el tema de esta investigación, la ecuación incorpora además el área de residencia, el sexo y una interacción entre escolaridad y residencia:
+
+$$
+\ln(w_i)=\beta_0+\beta_1 Esc_i+\beta_2 Exp_i+\beta_3 Exp_i^2+\beta_4 Rural_i+\beta_5 Hombre_i+\beta_6(Esc_i\times Rural_i)+u_i
+$$
+
+Donde:
+
+- $\ln(w_i)$ representa el logaritmo natural del ingreso laboral de la persona $i$.
+- $Esc_i$ corresponde a los años de escolaridad aprobados.
+- $Exp_i$ es la experiencia potencial, aproximada mediante la edad menos los años de escolaridad y seis años de edad inicial: $Exp_i=\max(0,Edad_i-Esc_i-6)$.
+- $Exp_i^2$ es la experiencia potencial elevada al cuadrado, incluida para permitir que su relación con el ingreso no sea lineal.
+- $Rural_i$ toma el valor de 1 para las personas del área rural y 0 para las del área urbana.
+- $Hombre_i$ toma el valor de 1 para hombres y 0 para mujeres.
+- $Esc_i\times Rural_i$ permite examinar si la asociación entre escolaridad e ingreso difiere entre las áreas rural y urbana.
+- $u_i$ representa el término de error.
+
+En esta especificación, el coeficiente $\beta_1$ representa la asociación entre un año adicional de escolaridad y el logaritmo del ingreso para el grupo urbano de referencia. La suma $\beta_1+\beta_6$ representa esa asociación para el grupo rural. El coeficiente de la experiencia al cuadrado permite identificar si el incremento asociado con la experiencia disminuye a medida que esta aumenta.
+
+La ecuación se deja planteada como una ampliación metodológica y su estimación se mantiene en un script independiente. Por ahora, los gráficos de dispersión y la tabla ANOVA continúan siendo los productos centrales solicitados por el docente; no se incorporan todavía tablas de coeficientes ni interpretación de resultados econométricos.

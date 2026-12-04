@@ -5,23 +5,32 @@ book:
   title: "Zonas Urbanas y Rurales"
   author: "María Andrade & Camila Cedeño"
   date: "28/10/2026"
-
   chapters:
     - index.qmd
     - capitulos/intro.qmd
-    - capitulos/datos_variables.qmd
     - capitulos/revision_literatura.qmd
+    - capitulos/datos_variables.qmd
+    - capitulos/metodologia.qmd
     - capitulos/references.qmd
 
 bibliography: referencias.bib
+csl: apa.csl
 lang: es
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
-
+    theme: cosmo
+    css: apa.css
+    toc: true
   pdf:
     documentclass: scrreprt
-number-sections: true
+    pdf-engine: xelatex
+    mainfont: "Times New Roman"
+    fontsize: 11pt
+    geometry:
+      - letterpaper
+      - margin=1in
+    linestretch: 2
+    include-in-header: apa-header.tex
+
+number-sections: false
