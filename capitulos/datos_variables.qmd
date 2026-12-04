@@ -3,10 +3,90 @@
 
 ## Definición y medición de las variables
 
-Para el desarrollo de la investigación se consideran variables relacionadas con las características educativas, demográficas y territoriales de los trabajadores. La escolaridad se medirá mediante los años de educación aprobados por cada individuo, mientras que la edad se expresará en años cumplidos al momento de la encuesta.
+Para analizar la relación entre el nivel educativo, los ingresos laborales y el área de residencia de la población ecuatoriana, se emplean variables económicas, educativas, demográficas y territoriales obtenidas de la Encuesta Nacional de Empleo, Desempleo y Subempleo (ENEMDU) de 2025.
 
-La experiencia potencial se calculará mediante la diferencia entre la edad, los años de escolaridad y seis años correspondientes a la edad aproximada de inicio de la educación formal. Además, se incorporará su valor al cuadrado para considerar que la relación entre experiencia e ingresos puede presentar un comportamiento no lineal.
+### Variable dependiente
 
-El sexo se identificará mediante una variable categórica que distinguirá entre hombres y mujeres. Por su parte, la residencia será la variable independiente principal y permitirá diferenciar a los trabajadores de las zonas urbanas y rurales.
+**Ingreso laboral (`log_ingreso`).** Se define como la remuneración económica que recibe una persona por el desarrollo de una actividad laboral. El ingreso original se expresa en dólares estadounidenses y se transforma mediante el logaritmo natural:
 
-Finalmente, se considerarán como variables de control la escolaridad, la experiencia potencial y el sexo, con el propósito de analizar las diferencias de ingresos laborales asociadas con el área de residencia. También se evaluará la interacción entre residencia y escolaridad para identificar si la relación entre educación e ingresos presenta diferencias entre ambos territorios
+$$
+\ln(Y_i)=\ln(Ingreso_i)
+$$
+
+Esta transformación permite reducir la asimetría de la distribución de los ingresos y facilita la interpretación porcentual de los coeficientes del modelo econométrico. Para su construcción se requieren ingresos estrictamente positivos.
+
+### Variables independientes
+
+**Años de escolaridad (`esc`).** Representa el número de años de educación formal aprobados por cada individuo. Se mide en años y constituye una variable cuantitativa discreta. Su inclusión permite examinar la relación entre la acumulación de capital humano y los ingresos laborales.
+
+**Nivel educativo (`educacion_codigo`).** Representa el nivel de instrucción alcanzado por cada individuo. Se mide mediante categorías educativas ordenadas, como educación primaria, secundaria y superior, según la clasificación utilizada en la base procesada. Es una variable cualitativa ordinal utilizada principalmente en el análisis de varianza (ANOVA).
+
+**Área de residencia (`area_rural`).** Identifica la ubicación geográfica habitual del individuo, diferenciando entre zonas urbanas y rurales. Se mide mediante una variable dicotómica cuya codificación es:
+
+$$
+Rural_i=\begin{cases}
+0 & \text{Área urbana}\\
+1 & \text{Área rural}
+\end{cases}
+$$
+
+Esta variable permite identificar diferencias en los ingresos laborales asociadas con el lugar de residencia.
+
+### Variables de control
+
+**Edad (`Edad`).** Representa el tiempo transcurrido desde el nacimiento del individuo hasta el momento de realización de la encuesta. Se mide en años cumplidos y corresponde a una variable cuantitativa discreta. Se utiliza para construir la experiencia laboral potencial.
+
+**Sexo (`Sexo`).** Corresponde a la característica demográfica registrada en la ENEMDU. En el modelo econométrico se recodifica mediante una variable dicotómica:
+
+$$
+Hombre_i=\begin{cases}
+0 & \text{Mujer}\\
+1 & \text{Hombre}
+\end{cases}
+$$
+
+Su incorporación permite controlar las diferencias de ingresos laborales asociadas con el sexo de los individuos.
+
+**Experiencia laboral potencial (`experiencia`).** Representa una aproximación al número de años que una persona podría haber permanecido en el mercado laboral después de finalizar su educación formal. Debido a que no se dispone de una medición directa de la trayectoria laboral en el código utilizado, se calcula mediante la siguiente expresión:
+
+$$
+Exp_i=\max(0,Edad_i-Esc_i-6)
+$$
+
+El valor de seis representa la edad aproximada de inicio de la educación formal. Los resultados negativos se sustituyen por cero, siguiendo el criterio establecido en el código de R.
+
+**Experiencia laboral potencial al cuadrado.** Se obtiene elevando al cuadrado la experiencia laboral potencial (`I(experiencia^2)` en el modelo de R):
+
+$$
+Exp_i^2=(Exp_i)^2
+$$
+
+Su incorporación permite analizar una posible relación no lineal entre la experiencia y los ingresos laborales, considerando que los incrementos asociados con la experiencia pueden disminuir conforme aumenta la trayectoria laboral.
+
+### Variable de interacción
+
+**Escolaridad y área de residencia (`esc:rural`).** Se construye mediante la multiplicación de los años de escolaridad por la variable dicotómica de residencia rural:
+
+$$
+Interacción_i=Esc_i\times Rural_i
+$$
+
+Esta variable permite examinar si la relación entre la educación y los ingresos laborales presenta diferencias entre las zonas urbanas y rurales.
+
+## Tabla de operacionalización de las variables
+
+| Variable | Definición | Medición | Tipo de variable |
+|---|---|---|---|
+| Ingreso laboral | Remuneración obtenida por una actividad laboral. | Logaritmo natural del ingreso en USD. | Cuantitativa continua |
+| Escolaridad | Años de educación formal aprobados. | Años de estudio. | Cuantitativa discreta |
+| Nivel educativo | Nivel de instrucción alcanzado. | Categorías educativas ordenadas. | Cualitativa ordinal |
+| Área de residencia | Ubicación geográfica habitual. | 0 = Urbana; 1 = Rural. | Cualitativa dicotómica |
+| Edad | Edad del individuo al momento de la encuesta. | Años cumplidos. | Cuantitativa discreta |
+| Sexo | Característica demográfica registrada. | 0 = Mujer; 1 = Hombre, en el modelo. | Cualitativa dicotómica |
+| Experiencia potencial | Aproximación de la trayectoria laboral. | Edad − escolaridad − 6, con mínimo de cero. | Cuantitativa discreta |
+| Experiencia al cuadrado | Término cuadrático de la experiencia potencial. | Experiencia elevada al cuadrado. | Cuantitativa discreta |
+| Interacción | Relación conjunta entre escolaridad y residencia. | Escolaridad × residencia rural. | Cuantitativa discreta |
+
+: Definición y operacionalización de las variables de la investigación {#tbl-operacionalizacion}
+
+*Nota.* Elaboración propia a partir de la ENEMDU 2025 y de la especificación econométrica de la investigación.
