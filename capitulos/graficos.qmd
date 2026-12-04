@@ -1,0 +1,21 @@
+# Gráficos y análisis de varianza
+
+En este capítulo se presentan los gráficos elaborados para examinar la relación entre la educación, el área de residencia y los ingresos. Además, se incorpora la tabla correspondiente al análisis de varianza (ANOVA) del ingreso.
+
+## Educación y área de residencia
+
+La siguiente figura presenta el gráfico de dispersión de la educación según el área de residencia.
+
+![Figura 1. Dispersión de la educación según el área de residencia.](../dispersion_educacion_area.png){#fig-dispersion-educacion-area width="95%"}
+
+## Educación e ingresos
+
+La siguiente figura presenta el gráfico de dispersión entre la educación y los ingresos.
+
+![Figura 2. Dispersión entre educación e ingresos.](../dispersion_educacion_ingreso.png){#fig-dispersion-educacion-ingreso width="95%"}
+
+## Análisis de varianza del ingreso
+
+A continuación, se incorpora la tabla del análisis de varianza (ANOVA) aplicado al ingreso.
+
+![Tabla 1. Análisis de varianza del ingreso.](../tabla_anova_ingreso.png){#fig-tabla-anova-ingreso width="95%"}

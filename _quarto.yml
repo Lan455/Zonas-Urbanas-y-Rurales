@@ -11,6 +11,7 @@ book:
     - capitulos/revision_literatura.qmd
     - capitulos/datos_variables.qmd
     - capitulos/metodologia.qmd
+    - capitulos/graficos.qmd
     - capitulos/references.qmd
 
 bibliography: referencias.bib
