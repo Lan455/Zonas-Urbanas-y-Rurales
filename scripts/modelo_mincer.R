@@ -243,22 +243,20 @@ nota_tabla <- paste0(
   " * p < .05. ** p < .01. *** p < .001."
 )
 
-# 8. Exportar resultados a la carpeta resultados
-carpeta_salida <- "resultados"
-dir.create(carpeta_salida, showWarnings = FALSE, recursive = TRUE)
+# Cargar el paquete
+library(gt)
 
-utils::write.csv(
-  tabla_mincer,
-  file = file.path(carpeta_salida, "tabla_mincer.csv"),
-  row.names = FALSE,
-  fileEncoding = "UTF-8"
+# Convertir la tabla de Mincer a formato gt
+tabla_gt <- gt(tabla_mincer)
+
+
+
+# Exportar a PNG
+gt::gtsave(
+  data = tabla_gt,
+  filename = "tabla_mincer.png"
 )
-saveRDS(modelo_mincer, file.path(carpeta_salida, "modelo_mincer.rds"))
 
-#PARA Guardar imagen
+exists("tabla_mincer")
 
-install.packages("gt")
-
-print(tabla_mincer)
-# Guardar tabla como imagen (opcional)
-gtsave("tabla_mincer.png")
+file.exists("resultados/tabla_mincer.png")

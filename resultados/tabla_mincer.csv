@@ -1,8 +1,0 @@
-"Variable","Coeficiente","Error estándar","Estadístico t/z","Valor p"
-"Constante","4.379***","0.067","65.544","< .001"
-"Escolaridad (años)","0.104***","0.003","30.370","< .001"
-"Residencia rural (1 = rural)","0.134","0.089","1.511",".131"
-"Experiencia potencial","0.039***","0.002","21.023","< .001"
-"Experiencia potencial al cuadrado","-0.001***","0.000","-14.489","< .001"
-"Hombre (1 = sí)","0.194***","0.015","12.886","< .001"
-"Escolaridad × residencia rural","-0.010","0.006","-1.551",".121"

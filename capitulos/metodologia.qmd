@@ -2,7 +2,7 @@
 
 ## Ecuación de ingresos de Mincer
 
-Como especificación econométrica complementaria se plantea la ecuación de ingresos de Mincer, que relaciona el ingreso laboral con la educación y la experiencia potencial del individuo [@Mincer1974]. Para el tema de esta investigación, la ecuación incorpora además el área de residencia, el sexo y una interacción entre escolaridad y residencia:
+Como especificación econométrica complementaria se plantea la ecuación de ingresos de Mincer, que relaciona el ingreso laboral con la educación y la experiencia potencial del individuo @Mincer1958. Para el tema de esta investigación, la ecuación incorpora además el área de residencia, el sexo y una interacción entre escolaridad y residencia:
 
 $$
 \ln(w_i)=\beta_0+\beta_1 Esc_i+\beta_2 Exp_i+\beta_3 Exp_i^2+\beta_4 Rural_i+\beta_5 Hombre_i+\beta_6(Esc_i\times Rural_i)+u_i
@@ -21,4 +21,4 @@ Donde:
 
 En esta especificación, el coeficiente $\beta_1$ representa la asociación entre un año adicional de escolaridad y el logaritmo del ingreso para el grupo urbano de referencia. La suma $\beta_1+\beta_6$ representa esa asociación para el grupo rural. El coeficiente de la experiencia al cuadrado permite identificar si el incremento asociado con la experiencia disminuye a medida que esta aumenta.
 
-La ecuación se deja planteada como una ampliación metodológica y su estimación se mantiene en un script independiente. Por ahora, los gráficos de dispersión y la tabla ANOVA continúan siendo los productos centrales solicitados por el docente; no se incorporan todavía tablas de coeficientes ni interpretación de resultados econométricos.
+
